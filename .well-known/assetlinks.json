@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.arilcihuyy.snscanner",
+      "sha256_cert_fingerprints": [
+        "81:A1:3E:5B:18:A3:72:D1:04:66:28:41:56:9A:62:7A:DB:2A:D8:A1:41:FC:4B:28:C5:B0:52:63:6E:B4:AE:14"
+      ]
+    }
+  }
+]
