@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Warehouse SN Scanner</title>
+    <meta name="theme-color" content="#f4f1ea" />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: #f4f1ea;
+        color: #14120f;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      main {
+        width: min(100%, 420px);
+        background: #fbfaf7;
+        border: 1px solid rgba(20, 18, 15, 0.1);
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: 0 24px 60px -36px rgba(20, 18, 15, 0.45);
+      }
+      .mark {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        display: grid;
+        place-items: center;
+        background: #e94e24;
+        color: #fff;
+        font-weight: 700;
+        letter-spacing: -0.04em;
+      }
+      h1 { margin: 18px 0 8px; font-size: 26px; letter-spacing: -0.04em; }
+      p { margin: 0 0 20px; line-height: 1.55; color: #5c554c; }
+      a.button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        border-radius: 16px;
+        background: #14120f;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 650;
+      }
+      a.secondary {
+        display: inline-block;
+        margin-top: 14px;
+        color: #b23a17;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      small { display: block; margin-top: 18px; color: #7b7268; line-height: 1.5; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">SN</div>
+      <h1>Warehouse SN Scanner</h1>
+      <p>Scanner Serial Number untuk gudang. Cocokkan daftar SN atau kumpulkan SN bebas, lalu ekspor ke Excel.</p>
+      <a class="button" href="/warehouse-sn-scanner/">Buka aplikasi web</a>
+      <a class="secondary" href="https://github.com/arilcihuyy/warehouse-sn-scanner/releases/latest">Unduh APK Android</a>
+      <small>Data tersimpan di perangkat. Tanpa server, tanpa akun.</small>
+    </main>
+  </body>
+</html>
